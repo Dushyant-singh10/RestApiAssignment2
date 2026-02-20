@@ -14,11 +14,11 @@ public class HateosController {
     List<User> users = new ArrayList<>();
 
     public HateosController() {
-        users.add(new User(1,"Himanshu","h@gmail.com",""));
+        users.add(new User(1,"Dushyant","ds@gmail.com",""));
         users.add(new User(2,"Rohit","r@gmail.com",""));
     }
 
-    @GetMapping("/Husers/{id}")
+    @GetMapping("/Dusers/{id}")
     public EntityModel<User> getUser(@PathVariable int id) {
 
         User user = users.stream()

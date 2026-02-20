@@ -12,10 +12,10 @@ public class User {
     @Schema(description = "User ID", example = "1")
     private int id;
 
-    @Schema(description = "User name", example = "Himanshu")
+    @Schema(description = "User name", example = "Dushyant")
     private String name;
 
-    @Schema(description = "User email", example = "himanshu@gmail.com")
+    @Schema(description = "User email", example = "Dushyant@gmail.com")
     private String email;
     @JsonIgnore
     private String password;

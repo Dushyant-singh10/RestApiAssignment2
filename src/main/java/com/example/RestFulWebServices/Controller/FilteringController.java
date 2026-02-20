@@ -14,13 +14,13 @@ import java.util.List;
 @RestController
 public class FilteringController {
 
-//    List<User> userss = new ArrayList<>();
-//
-//    @PostMapping("/users-static")
-//    public User saveUserStatic(@RequestBody User user) {
-//        userss.add(user);
-//        return user;
-//    }
+    List<User> userss = new ArrayList<>();
+
+    @PostMapping("/users-static")
+    public User saveUserStatic(@RequestBody User user) {
+        userss.add(user);
+        return user;
+   }
 
 
     List<DynamicUser> users = new ArrayList<>();

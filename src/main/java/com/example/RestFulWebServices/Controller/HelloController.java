@@ -40,8 +40,8 @@ public class HelloController {
     }
 //     Multiple parameters
 //    welcome.message=Hello {0}, your age is {1}
-//    Controller: new Object[]{"Himanshu", 22}
+//    Controller: new Object[]{"Dushyant", 22}
 //
 //    Output:
-//    Hello Himanshu, your age is 22
+//    Hello Dushyant, your age is 22
 }
